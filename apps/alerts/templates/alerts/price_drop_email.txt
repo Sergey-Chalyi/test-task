@@ -1,0 +1,8 @@
+Good news!
+
+The price of "{{ product_name }}" has dropped to {{ current_price }} {{ currency }},
+which is at or below your target of {{ threshold_price }} {{ currency }}.
+
+(Lowest price observed on {{ date }}.)
+
+You are receiving this because you set a price alert for this product.
