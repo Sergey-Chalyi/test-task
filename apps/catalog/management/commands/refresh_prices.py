@@ -18,6 +18,6 @@ class Command(BaseCommand):
                 count = ingest_store_prices(store)
                 total += count
                 self.stdout.write(f"{store.code}: {count} prices")
-            except Exception as exc:  # noqa: BLE001 - surface but keep going
+            except Exception as exc:
                 self.stderr.write(self.style.WARNING(f"{store.code} failed: {exc}"))
         self.stdout.write(self.style.SUCCESS(f"Stored {total} prices total."))

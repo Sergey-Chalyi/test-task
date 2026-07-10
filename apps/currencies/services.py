@@ -12,8 +12,8 @@ from __future__ import annotations
 import bisect
 import datetime as dt
 import logging
+from collections.abc import Iterable
 from decimal import Decimal
-from typing import Iterable
 
 from django.conf import settings
 from django.db import transaction

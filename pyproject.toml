@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# Auto-generated migrations shouldn't be linted.
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RUF"]
+# RUF012: Django/DRF idioms (Meta, serializer `fields`, admin attrs) are not
+# genuinely-mutable shared defaults; annotating them all with ClassVar is noise.
+ignore = ["RUF012"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["apps", "config"]

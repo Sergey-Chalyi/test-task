@@ -4,7 +4,7 @@ Lets the suite run anywhere without Postgres/Redis. The application code is
 database-agnostic (no Postgres-only fields), and the bulk upserts used rely on
 ``ON CONFLICT``, which modern SQLite supports.
 """
-from .settings import *  # noqa: F401,F403
+from .settings import *  # noqa: F403
 
 DATABASES = {
     "default": {

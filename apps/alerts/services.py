@@ -12,8 +12,7 @@ from django.template.loader import render_to_string
 from django.utils import timezone
 
 from apps.catalog.models import ProductDailyStat
-from apps.currencies.services import conversion_factor
-from apps.currencies.services import RateUnavailable
+from apps.currencies.services import RateUnavailable, conversion_factor
 
 from .models import PriceAlert
 
